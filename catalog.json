@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "updated": "2026-12-21",
+  "kuis": [
+    {
+      "id": "kmxqfof4mkz49",
+      "title": "Erkem-ai",
+      "composer": "Halyq",
+      "difficulty": 2,
+      "steps": 28,
+      "version": 1,
+      "file": "kuis/kmxqfof4mkz49.json"
+    },
+    {
+      "id": "k_kelinshek",
+      "title": "Келіншек",
+      "composer": "Халық күйі (folk)",
+      "difficulty": 3,
+      "steps": 247,
+      "version": 1,
+      "file": "kuis/k_kelinshek.json"
+    },
+    {
+      "id": "k_kenes",
+      "title": "Кеңес",
+      "composer": "Халық күйі (folk), notated by Л. Хамиди",
+      "difficulty": 3,
+      "steps": 170,
+      "version": 1,
+      "file": "kuis/k_kenes.json"
+    }
+  ]
+}
