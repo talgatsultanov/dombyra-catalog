@@ -63,6 +63,16 @@
    "steps": 170,
    "version": 1,
    "file": "kuis/k_kenes.json"
+  },
+  {
+   "id": "kmxyutr3w0ldy",
+   "title": "New kui",
+   "composer": "",
+   "difficulty": 1,
+   "tempo": 80,
+   "steps": 2,
+   "version": 1,
+   "file": "kuis/kmxyutr3w0ldy.json"
   }
  ]
 }
